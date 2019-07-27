@@ -14,10 +14,13 @@ Welcome to the ubiquitous_display_navigation wiki!
 - #### ROS kinetic の場合
 
 
+
     sudo apt-get install ros-kinetic-navigation
+
     sudo apt-get install ros-kinetic-slam-gmapping
 
 - #### ROS melodic の場合
+
 
 
     sudo apt-get install ros-melodic-navigation
@@ -49,3 +52,5 @@ rosbagを使い __/tf__ と __/scan__ を記録し，引数にそのbagファイ
 [こちらのパッケージ](https://github.com/ais-lab/ubiquitous_display_bringup)をインストールし，2つのLidarをマージしてから実行してください
 
     roslaunch ubiquitous_display_navigation navigation.launch
+
+##### ゴール座標を指定する
