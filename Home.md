@@ -41,8 +41,9 @@ Welcome to the ubiquitous_display_navigation wiki!
 実行方法
 ---
 ### 1. SLAMを実行する
-rosbagを使い __/tf__ と __/scan__ を記録し，引数にそのbagファイルを指定してください 
+rosbagを使い __/tf__ と __/scan__ を記録し，引数にそのbagファイルを指定してください
 
     roslaunch ubiquitous_display_navigation gmapping.launch bag_filename:={filename}
 
 ### 2. NAVIGATIONを実行する
+    roslaunch ubiquitous_display_navigation navigation.launch
