@@ -46,4 +46,6 @@ rosbagを使い __/tf__ と __/scan__ を記録し，引数にそのbagファイ
     roslaunch ubiquitous_display_navigation gmapping.launch bag_filename:={filename}
 
 ### 2. NAVIGATIONを実行する
+[こちらのパッケージ](https://github.com/ais-lab/ubiquitous_display_bringup)をインストールし，2つのLidarをマージしてから実行してください
+
     roslaunch ubiquitous_display_navigation navigation.launch
